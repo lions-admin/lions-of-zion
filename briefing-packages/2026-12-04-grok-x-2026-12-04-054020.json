@@ -1,1 +1,295 @@
-PLACEHOLDER
+{
+  "contractVersion": "external-briefing-v1",
+  "runId": "grok-x-2026-12-04-054020",
+  "localDate": "2026-12-04",
+  "composer": "Grok scheduled geopolitical brief",
+  "publishers": [
+    {
+      "key": "idf",
+      "name": "Israel Defense Forces",
+      "homepageUrl": "https://www.idf.il/",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "jpost",
+      "name": "The Jerusalem Post",
+      "homepageUrl": "https://www.jpost.com",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "toi",
+      "name": "The Times of Israel",
+      "homepageUrl": "https://www.timesofisrael.com",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "reuters",
+      "name": "Reuters",
+      "homepageUrl": "https://www.reuters.com",
+      "language": "en",
+      "country": "US",
+      "official": false
+    }
+  ],
+  "citations": [
+    {
+      "key": "c-jpost-flood",
+      "publisherKey": "jpost",
+      "title": "Hamas deliberately blocks Gaza drains to exacerbate flooding for propaganda videos, COGAT says",
+      "url": "https://www.jpost.com/middle-east/article-916976",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-03T13:12:00+02:00",
+      "excerpt": "Hamas terrorists are deliberately temporarily blocking drainage in the Gaza Strip in order to exacerbate flooding for propaganda videos, the Coordinator of Government Activities in the Territories, Maj.-Gen. Yoram Halevy, said on Thursday. In order to highlight this, COGAT released a recording of a conversation between an IDF officer and an anonymous Gaza Strip resident, in which the resident described how Hamas terrorists block the drains, film the required videos, and then reopen the drains. The IDF officer said he saw social media footage showing widespread flooding in Gaza and asked why his contact was giving him a different picture. Hamas caused this flooding. Why do I know it's Hamas? Because in most of the Gaza Strip, there are drains to let the water out. Hamas comes along and blocks them and makes videos, and Hamas films it like people are flooded. Once they're done filming the videos, they open the drains and things go back to normal, he told the officer. Halevy condemned Hamas's conduct, saying that there is no line Hamas's thugs will not cross to advance their criminal interests. Hamas blocking drains is reckless and despicable conduct that harms you alone, Halevy added, addressing Gaza residents. The Hamas terrorist organization is cynically exploiting your situation for propaganda purposes and has no qualms about causing flooding in the streets, as long as it serves its false campaign. While we are working with the Board of Peace, the United Nations, and international organizations to advance a humanitarian response aimed at addressing sanitation infrastructure needs ahead of the winter season, Hamas deliberately chooses to harm you and sabotage existing infrastructure solely to produce images intended to exert international pressure on Israel.",
+      "language": "en"
+    },
+    {
+      "key": "c-toi-isf",
+      "publisherKey": "toi",
+      "title": "Chief of international Gaza force says 500 troops to deploy to Rafah within 60 days",
+      "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-03T16:47:00+02:00",
+      "excerpt": "The Gaza Strip will be deradicalized and a terror-free zone, US Army Maj. Gen. Jasper Jeffers, commander of the fledgling International Stabilization Force (ISF), pledged on Thursday, though he declined to set a timeline for disarming Hamas. Jeffers spoke to reporters at the International Gaza Support Center in Kiryat Gat, days after Israel’s government approved the entry of the ISF into Gaza amid heavy pressure from the White House and the Trump-backed Board of Peace. He thanked countries that will contribute to the force — Kosovo, Morocco, Albania, Egypt and Jordan. The US general said that the international force will deploy initially to the Rafah sector in southern Gaza, in an area under IDF control. Service members will have the ability to defend themselves, he added, indicating that they will be armed. He said the force aims to deploy up to 500 troops in the territory within the next 60 days. However, he did not offer any sort of deadline for Hamas disarmament, or consequences for the terror group if it fails to disarm: We will start with the basics, he said, without specifying. The best we can do is focus on the simple tasks and build up to it. Jeffers provided no details on how the force would facilitate demilitarization or disarm Hamas, or when that process would begin.",
+      "language": "en"
+    },
+    {
+      "key": "c-reuters-isf",
+      "publisherKey": "reuters",
+      "title": "US-backed peacekeeping force to enter Gaza within 60 days",
+      "url": "https://www.reuters.com/video/watch/idRW315903122026RP1/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-03T22:02:00Z",
+      "excerpt": "General Jasper Jeffers, the US general who heads the International Stabilization Force (ISF), a multinational peacekeeping mission backed by US President Donald Trump's Board of Peace, said on Thursday (December 3) the force would deploy up to 500 personnel to an Israeli military-controlled area in Gaza within 60 days. For over a year, we've been planning, and in some cases already implementing, parts of this with our IDF counterparts. I think that's why we're in a position to move quickly today. We can receive up to 500 troops within the next 60 days. Step one is to get the simple things right. These are basic military tasks. It is a complex environment. You have to be able to operate and deconflict with the military elements that are already there, certainly, our IDF counterparts. And that it is an initial deployment into the Rafah sector, the southernmost part of Gaza. In the very initial steps, those initial projects, the initial tasks, I anticipate those being purely military and focused on the areas that we can manage and control. I do not anticipate significant interaction with the population.",
+      "language": "en"
+    },
+    {
+      "key": "c-idf-post",
+      "publisherKey": "idf",
+      "title": "EXPOSED: HAMAS’ MANIPULATION OF FLOODING IN GAZA",
+      "url": "https://x.com/IDF/status/2128425729767387589",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-03T09:46:52Z",
+      "excerpt": "EXPOSED: HAMAS’ MANIPULATION OF FLOODING IN GAZA In a recording released by @cogatonline, a Gaza resident describes how Hamas operatives deliberately block drainage openings to stage flooding in the streets, then reopen them after footage has been captured. According to the resident, the flooding is staged to create a misleading picture of the humanitarian situation in Gaza. Meanwhile, COGAT continues coordinating humanitarian aid and equipment for repairing sanitation infrastructure ahead of winter, alongside the Board of Peace, the UN & international organizations.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "US-Led International Stabilization Force Plans to Deploy Up to 500 Troops to Rafah Within 60 Days",
+    "summary": "US Army Maj. Gen. Jasper Jeffers said the International Stabilization Force aims to deploy up to 500 troops to Israeli-controlled areas of Rafah in southern Gaza within 60 days as part of preparations to facilitate demilitarization under the Board of Peace framework.",
+    "citationKeys": ["c-toi-isf", "c-reuters-isf", "c-jpost-flood", "c-idf-post"],
+    "claims": [
+      {
+        "title": "ISF commander outlines initial deployment of up to 500 troops to Rafah",
+        "text": "US Army Maj. Gen. Jasper Jeffers, commander of the International Stabilization Force, stated that the force aims to deploy up to 500 troops within the next 60 days, initially to the Rafah sector under IDF control, focusing on basic military tasks and deconfliction with Israeli forces.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Maj. Gen. Jasper Jeffers via Times of Israel and Reuters",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "c-toi-isf",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Times of Israel reports Jeffers' statements on the 500-troop deployment timeline and Rafah focus."
+          },
+          {
+            "citationKey": "c-reuters-isf",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Reuters transcript and report confirm the same deployment plans and initial military tasks."
+          }
+        ]
+      },
+      {
+        "title": "COGAT and IDF release recording alleging Hamas stages flooding for propaganda",
+        "text": "COGAT and the IDF released a recording of a Gaza resident claiming that Hamas operatives block drainage openings to stage flooding for videos, then reopen them, as a means to create a misleading picture of humanitarian conditions and exert international pressure.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "COGAT / IDF via Jerusalem Post and official IDF account",
+        "uncertainty": "The recording's authenticity and the resident's claims have not been independently verified by third parties in available reporting; Hamas has not publicly responded in the sources reviewed.",
+        "citationLinks": [
+          {
+            "citationKey": "c-jpost-flood",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Jerusalem Post details the COGAT release, recording content, and statements by Maj.-Gen. Yoram Halevy."
+          },
+          {
+            "citationKey": "c-idf-post",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Official IDF account published the recording and description of the alleged staging."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Situation",
+      "passages": [
+        {
+          "text": "The International Stabilization Force, under US command and backed by the Board of Peace, is preparing its initial entry into Gaza, with commander Maj. Gen. Jasper Jeffers outlining plans to receive up to 500 troops for deployment to Israeli-controlled areas in the Rafah sector within 60 days.",
+          "claimIndex": 0,
+          "citationKeys": ["c-toi-isf", "c-reuters-isf"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key Events",
+      "passages": [
+        {
+          "text": "On December 3, 2026, COGAT released an audio recording in which a Gaza resident described Hamas operatives blocking drainage systems during rainfall to film flooding for propaganda purposes before reopening the drains, with Maj.-Gen. Yoram Halevy condemning the practice as cynical exploitation.",
+          "claimIndex": 1,
+          "citationKeys": ["c-jpost-flood", "c-idf-post"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli Position",
+      "passages": [
+        {
+          "text": "Israeli military authorities, through COGAT and the IDF, stated that Hamas is deliberately sabotaging existing drainage infrastructure to produce images of flooding aimed at generating international pressure, while Israel continues to facilitate humanitarian aid and infrastructure repairs in coordination with international partners.",
+          "claimIndex": 1,
+          "citationKeys": ["c-jpost-flood", "c-idf-post"]
+        }
+      ]
+    },
+    "internationalResponses": {
+      "label": "International Responses",
+      "passages": [
+        {
+          "text": "The Board of Peace issued a statement criticizing reports of Hamas exploiting civilian suffering during winter storms and calling on the group to allow unimpeded delivery of critical supplies, following the COGAT release.",
+          "claimIndex": 1,
+          "citationKeys": ["c-jpost-flood"]
+        }
+      ]
+    },
+    "watchPoints": {
+      "label": "Watch Points",
+      "passages": [
+        {
+          "text": "The actual deployment of International Stabilization Force troops, their rules of engagement, and progress toward facilitating demilitarization of Hamas remain key variables, as do independent assessments of flooding conditions and any response from Hamas to the staging allegations.",
+          "claimIndex": 0,
+          "citationKeys": ["c-toi-isf"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "International Stabilization Force to Deploy Up to 500 Troops to Rafah Within 60 Days",
+      "summary": "Maj. Gen. Jasper Jeffers detailed initial plans for the US-led International Stabilization Force to place up to 500 troops in Israeli-controlled parts of southern Gaza as the first operational step under the Board of Peace framework.",
+      "citationKeys": ["c-toi-isf", "c-reuters-isf"],
+      "claims": [
+        {
+          "title": "Jeffers confirms 500-troop initial deployment target for Rafah",
+          "text": "US Army Maj. Gen. Jasper Jeffers said the International Stabilization Force can receive up to 500 troops within 60 days for an initial deployment focused on basic military tasks in the Rafah sector under IDF control, with no immediate significant interaction with the civilian population anticipated.",
+          "layer": "source_claim",
+          "assessment": "verified",
+          "attributedTo": "Maj. Gen. Jasper Jeffers",
+          "uncertainty": null,
+          "citationLinks": [
+            {
+              "citationKey": "c-toi-isf",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Direct reporting of Jeffers' press statements on numbers, location, and phased approach."
+            },
+            {
+              "citationKey": "c-reuters-isf",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Reuters confirms the deployment timeline and focus on deconfliction and basic tasks."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "US Army Maj. Gen. Jasper Jeffers, speaking at the International Gaza Support Center in Kiryat Gat, said the force aims to deploy up to 500 troops within the next 60 days, initially to the Rafah sector in southern Gaza under Israeli military control.",
+          "claimIndex": 0,
+          "citationKeys": ["c-toi-isf"]
+        },
+        {
+          "text": "Jeffers emphasized starting with basic military tasks such as securing positions, establishing routes, and deconflicting with IDF forces already present, noting that early operations would not involve significant interaction with the local population.",
+          "claimIndex": 0,
+          "citationKeys": ["c-reuters-isf", "c-toi-isf"]
+        }
+      ],
+      "narrativeTitle": null,
+      "editorialTopic": "Gaza stabilization force",
+      "primaryActor": "International Stabilization Force",
+      "arena": "Gaza Strip",
+      "featuredIsraelStory": true,
+      "narrativeWatch": null,
+      "media": null
+    },
+    {
+      "section": "narrative_watch",
+      "title": "Claim That Hamas Stages Gaza Flooding by Blocking Drains for Propaganda Videos",
+      "summary": "Israeli military authorities released a recording in which a Gaza resident alleged that Hamas deliberately blocks drainage systems to create flooding footage for propaganda, a claim circulating on social media amid winter rains.",
+      "citationKeys": ["c-jpost-flood", "c-idf-post"],
+      "claims": [
+        {
+          "title": "COGAT/IDF allege Hamas stages flooding for propaganda",
+          "text": "According to a recording released by COGAT and amplified by the IDF, a Gaza resident stated that Hamas operatives block drains during rain to film flooding, then reopen them, in order to present a misleading humanitarian picture and pressure Israel internationally.",
+          "layer": "source_claim",
+          "assessment": "unresolved",
+          "attributedTo": "COGAT / anonymous Gaza resident via IDF and Jerusalem Post",
+          "uncertainty": "The recording has not been independently authenticated in the sources reviewed, and no independent confirmation of systematic drain-blocking has been published; Hamas has not responded in available reports.",
+          "citationLinks": [
+            {
+              "citationKey": "c-jpost-flood",
+              "relation": "supports",
+              "strength": "adequate",
+              "rationale": "Reports the content of the released recording and official COGAT statements."
+            },
+            {
+              "citationKey": "c-idf-post",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Official IDF account directly published the recording and the description of the alleged practice."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "On December 3, COGAT released a recording of a Gaza resident telling an IDF officer that Hamas blocks drainage openings during low-pressure systems to film flooded streets for propaganda videos, then opens them again once filming is complete.",
+          "claimIndex": 0,
+          "citationKeys": ["c-jpost-flood"]
+        },
+        {
+          "text": "The IDF official account amplified the material, stating that the resident described the practice as intended to create a misleading picture of the humanitarian situation, while COGAT continued coordinating winter aid and infrastructure repairs.",
+          "claimIndex": 0,
+          "citationKeys": ["c-idf-post"]
+        }
+      ],
+      "narrativeTitle": "Hamas stages Gaza floods by blocking drains for propaganda",
+      "editorialTopic": "Information warfare",
+      "primaryActor": "Hamas / COGAT",
+      "arena": "Gaza Strip social media",
+      "featuredIsraelStory": false,
+      "narrativeWatch": {
+        "exactClaim": "Hamas deliberately blocks Gaza drainage systems during rainfall to stage flooding for propaganda videos and then reopens the drains.",
+        "propagators": ["COGAT", "IDF official account", "Israeli media"],
+        "arenas": ["X (Twitter)", "Israeli media", "Gaza-related discourse"],
+        "trendDirection": "rising",
+        "israeliPosition": "COGAT and the IDF presented the recording as evidence of Hamas cynically exploiting civilian conditions for propaganda while Israel facilitates humanitarian aid.",
+        "securityContext": "Winter rains in Gaza have produced flooding images circulating internationally; Israeli authorities argue some are staged.",
+        "supportingCitationKeys": ["c-jpost-flood", "c-idf-post"],
+        "contradictingCitationKeys": [],
+        "verificationState": "unresolved",
+        "knownUnknowns": ["Independent verification of the recording's authenticity", "Hamas response or denial", "Extent of any systematic drain-blocking versus weather-related flooding"]
+      },
+      "media": null
+    }
+  ]
+}

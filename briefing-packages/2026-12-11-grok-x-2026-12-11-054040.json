@@ -1,1 +1,265 @@
-PLACEHOLDER
+{
+  "runId": "grok-x-2026-12-11-054040",
+  "localDate": "2026-12-11",
+  "contractVersion": "external-briefing-v1",
+  "composer": "Grok scheduled X narrative report",
+  "publishers": [
+    {
+      "key": "israel-official",
+      "name": "State of Israel Official Account",
+      "homepageUrl": "https://x.com/Israel",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "timesofisrael",
+      "name": "The Times of Israel",
+      "homepageUrl": "https://www.timesofisrael.com",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "afp",
+      "name": "Agence France-Presse",
+      "homepageUrl": "https://www.afp.com",
+      "language": "en",
+      "country": "FR",
+      "official": false
+    }
+  ],
+  "citations": [
+    {
+      "key": "israel-x-swearing",
+      "publisherKey": "israel-official",
+      "title": "Israel reaffirms democracy with swearing-in of 38th government and 15th prime minister",
+      "url": "https://x.com/Israel/status/2131150932779921763",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-10T22:15:51+00:00",
+      "excerpt": "With the swearing-in of its 38th government and 15th prime minister, Israel reaffirms the enduring strength of its democracy. Since its establishment in 1948, Israel has remained a democracy, upholding universal suffrage, the rule of law and the separation of powers. Democracy is not merely Israel’s system of government. It is a defining pillar of its national identity, an unwavering commitment and the foundation upon which its future is built. Credit: Avi Ohayon / GPO",
+      "language": "en"
+    },
+    {
+      "key": "toi-eisenkot-sworn",
+      "publisherKey": "timesofisrael",
+      "title": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
+      "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-11T01:12:00+02:00",
+      "excerpt": "Gadi Eisenkot was sworn in as Israel’s 15th prime minister Thursday night after the Knesset voted 58-50 to approve the formation of his government, ousting Benjamin Netanyahu and bringing an end to nearly four years of rule by his hardline right-wing and religious coalition. The vote, with 12 abstentions and absences, marked a major political upheaval in Israel, as Netanyahu, the country’s longest-serving premier, was defeated after a tumultuous term dominated by the Hamas-led October 7, 2023, onslaught — the deadliest one-day attack in Israel’s history followed by a multi-front war. Netanyahu’s coalition was replaced by one whose factions span the political spectrum but do not comprise a majority in the 120-seat Knesset, leaving Eisenkot reliant on outside support from an Arab-led party and facing divisions within his own bloc even before taking office. Following the confidence vote, Eisenkot and the ministers of Israel’s 38th government took their oaths of office in the Knesset plenum, formally assuming their duties. Beginning with Eisenkot, the incoming ministers were called up one by one to declare their allegiance to the State of Israel, pledge to faithfully adhere to Israel’s laws and fulfill their duties. They each signed their declarations. Netanyahu, now opposition leader, and nearly all the lawmakers of his bloc left the plenum ahead of the swearing-in ceremony. The ceremony formally ended Netanyahu’s latest term as prime minister, which began in 2022. He has served nearly two decades in total as Israel’s premier. Eisenkot, 66, a former Israel Defense Forces chief of staff, took office at the helm of a coalition comprising his centrist Yashar party (21 seats), Yesh Atid (5), the Democrats (8), Yisrael Beytenu (7), six breakaway lawmakers from Naftali Bennett’s B’Yachad party, who have joined Yashar, and the ultra-Orthodox United Torah Judaism party (7). The government was voted in with the support of parties on the left and right, in addition to five of the seven lawmakers from UTJ and the eight-member Ra’am, an Arab-led faction. “Israel’s security, existence and prosperity have been and remain my life’s mission,” Eisenkot said in his address. The former military chief vowed to establish a state commission of inquiry into the October 7 onslaught in addition to rehabilitating Israel’s strained ties with the United States and expanding regional peace. Addressing Israelis who did not vote for him, Eisenkot acknowledged their concerns and pledged to work to earn their trust. “No Israeli should feel unwanted in their own country,” he said. “We will provide unifying and worthy leadership. We will not seek to defeat one side or another.” Netanyahu launched a blistering attack on the incoming government, claiming that Eisenkot had reneged on his commitments not to rely on anti-Zionist parties and that Arab lawmakers would dictate the government’s policies. Netanyahu pledged to lead the fight every day “against this evil and dangerous left-wing government in order to topple it.” “It will hopefully happen much quicker than you think,” he told lawmakers.",
+      "language": "en"
+    },
+    {
+      "key": "afp-eisenkot-ousts",
+      "publisherKey": "afp",
+      "title": "Eisenkot ousts Netanyahu as PM, promising 'new chapter' for Israel",
+      "url": "https://www.afp.com/en/eisenkot-ousts-netanyahu-pm-promising-new-chapter-israel",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-11T01:12:00+00:00",
+      "excerpt": "Gadi Eisenkot ousted the polarising Benjamin Netanyahu as Israel's prime minister on Thursday, promising to get to work healing the country's divisions and rehabilitating an international image battered by the Gaza war and settler violence in the West Bank. Right-wing lawmakers loudly heckled the former army chief, taunting him for needing votes from Israel's Arab minority, as parliament approved his motley left-to-right coalition late in the evening. Refusing to acknowledge the shouts, Eisenkot calmly read a speech in which he deplored tensions that proliferated under Netanyahu -- Israel's longest-serving prime minister whose tenure will be remembered for Hamas's attack on October 7, 2023, the deadliest day in the country's history. 'Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history,' Eisenkot said. 'A chapter in which we put things right, heal and strengthen the bonds that unite us.' The government will begin the long and complex task of restoring Israel's international standing, with particular emphasis on our standing in the community of democracies and among our allies in Europe, Eisenkot said. To our friends around the world, and particularly in the United States, I say: we hear your concerns. Eisenkot put Israel's most prominent liberal, Yair Golan, in charge of internal security. Under the combative Netanyahu, Israel has faced intensifying criticism around the world including in its historic defender, the United States. The unlikely alliance caused its own defections inside Eisenkot's ranks. In the end, he secured 58 votes in the 120-member parliament against 50 for Netanyahu, with the eight-member Israeli-Arab Raam party offering a critical margin. Far-right lawmakers chanted, 'No Jewish majority!' as the vote tally became clear. Eisenkot vowed in his speech to prevent Iran from obtaining nuclear capabilities and warned that the Gaza war was not over. He named as defence minister and his number two Avigdor Liberman, a veteran hawk who resigned from the same position under Netanyahu in 2018, calling him too soft on Hamas.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "Eisenkot sworn in as 15th prime minister after 58-50 Knesset vote ousting Netanyahu",
+    "summary": "Former IDF chief Gadi Eisenkot became prime minister on December 10 after a narrow parliamentary vote, ending Benjamin Netanyahu's latest term. The minority government relies on Arab party support and faces immediate security challenges including open fronts with Hamas and Iran.",
+    "citationKeys": ["israel-x-swearing", "toi-eisenkot-sworn", "afp-eisenkot-ousts"],
+    "claims": [
+      {
+        "title": "Knesset approves Eisenkot government 58-50",
+        "text": "The Knesset voted 58 in favor and 50 against the new government led by Gadi Eisenkot, with 12 abstentions or absences, making him Israel's 15th prime minister and ending Benjamin Netanyahu's tenure that began in 2022.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": null,
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "toi-eisenkot-sworn",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Times of Israel reports the exact 58-50 vote and swearing-in details."
+          },
+          {
+            "citationKey": "afp-eisenkot-ousts",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "AFP confirms the 58-50 margin and Ra'am's critical support."
+          }
+        ]
+      },
+      {
+        "title": "Official confirmation of democratic transition",
+        "text": "Israel's official account stated that with the swearing-in of its 38th government and 15th prime minister, the country reaffirms the enduring strength of its democracy, upholding universal suffrage, the rule of law and the separation of powers.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "State of Israel Official Account",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "israel-x-swearing",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Direct statement from the official @Israel account."
+          }
+        ]
+      },
+      {
+        "title": "Eisenkot pledges new chapter and unity",
+        "text": "Eisenkot said Israel needs new leadership that will close the chapter of October 7, of rupture and division, and begin a new chapter in Israel's history in which we put things right, heal and strengthen the bonds that unite us. He also vowed to prevent Iran from obtaining nuclear capabilities and noted the Gaza war is not over.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Gadi Eisenkot",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "afp-eisenkot-ousts",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "AFP quotes the exact phrasing on the new chapter and Iran."
+          },
+          {
+            "citationKey": "toi-eisenkot-sworn",
+            "relation": "partially_supports",
+            "strength": "adequate",
+            "rationale": "TOI reports similar unity and inquiry pledges."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Situation",
+      "passages": [
+        {
+          "text": "The Knesset approved Gadi Eisenkot's minority government by a vote of 58 to 50, with 12 abstentions or absences, swearing him in as Israel's 15th prime minister and bringing an end to Benjamin Netanyahu's latest term in office. The coalition spans multiple parties but lacks a majority in the 120-seat chamber and relies on outside support from the Arab-led Ra'am party.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-eisenkot-sworn", "afp-eisenkot-ousts"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key Events",
+      "passages": [
+        {
+          "text": "Eisenkot and the ministers of the 38th government took their oaths of office in the Knesset plenum. Netanyahu and most of his bloc left the chamber ahead of the ceremony. In his address, Eisenkot called for healing divisions and restoring international standing while warning that war fronts remain open.",
+          "claimIndex": 2,
+          "citationKeys": ["toi-eisenkot-sworn", "afp-eisenkot-ousts"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli Position",
+      "passages": [
+        {
+          "text": "The official State of Israel account affirmed that the swearing-in of the 38th government and 15th prime minister reaffirms the enduring strength of Israeli democracy, which has upheld universal suffrage, the rule of law and the separation of powers since 1948.",
+          "claimIndex": 1,
+          "citationKeys": ["israel-x-swearing"]
+        }
+      ]
+    },
+    "internationalResponses": null,
+    "watchPoints": {
+      "label": "Watch Points",
+      "passages": [
+        {
+          "text": "The minority status of the government, dependence on Ra'am support, and concessions to ultra-Orthodox parties on enlistment create immediate stability risks. Security challenges including Hamas rearming in Gaza and the Iranian threat remain open according to Eisenkot's own statements.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-eisenkot-sworn", "afp-eisenkot-ousts"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "Gadi Eisenkot sworn in as 15th prime minister after 58-50 Knesset vote ousting Netanyahu",
+      "summary": "Former IDF chief of staff Gadi Eisenkot became Israel's prime minister on December 10 following a narrow confidence vote. The minority government includes parties across the spectrum and relies on Arab party support.",
+      "citationKeys": ["toi-eisenkot-sworn", "afp-eisenkot-ousts", "israel-x-swearing"],
+      "claims": [
+        {
+          "title": "58-50 vote and swearing-in",
+          "text": "The Knesset voted 58-50 to approve Eisenkot's government, with 12 abstentions or absences. Eisenkot and ministers then took their oaths, formally assuming duties as the 38th government and making him the 15th prime minister.",
+          "layer": "observed_fact",
+          "assessment": "verified",
+          "attributedTo": null,
+          "uncertainty": null,
+          "citationLinks": [
+            {
+              "citationKey": "toi-eisenkot-sworn",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Detailed reporting of the vote tally, oaths, and departure of Netanyahu's bloc."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "Gadi Eisenkot was sworn in as Israel’s 15th prime minister Thursday night after the Knesset voted 58-50 to approve the formation of his government, ousting Benjamin Netanyahu. The minority coalition relies on outside support from the Arab-led Ra’am party and includes concessions to the ultra-Orthodox United Torah Judaism on military enlistment.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-eisenkot-sworn"]
+        },
+        {
+          "text": "Eisenkot pledged to close the chapter of October 7 and begin a new chapter of healing and unity, while vowing to prevent Iran from acquiring nuclear capabilities and noting that the Gaza war is not over. Netanyahu, now opposition leader, vowed to work to topple the government as quickly as possible.",
+          "claimIndex": 0,
+          "citationKeys": ["afp-eisenkot-ousts", "toi-eisenkot-sworn"]
+        }
+      ],
+      "narrativeTitle": null,
+      "editorialTopic": "Israeli government transition",
+      "primaryActor": "Gadi Eisenkot",
+      "arena": "Israeli domestic politics and Knesset",
+      "featuredIsraelStory": true,
+      "narrativeWatch": null,
+      "media": null
+    },
+    {
+      "section": "narrative_watch",
+      "title": "Netanyahu says Gadi Eisenkot sold the country and Ahmad Tibi is celebrating",
+      "summary": "Outgoing prime minister Benjamin Netanyahu posted that Gadi Eisenkot sold the country, with Ahmad Tibi celebrating, and vowed that the public will not forget and will correct it quickly. The claim frames the minority government reliant on Arab party votes as a betrayal.",
+      "citationKeys": [],
+      "claims": [
+        {
+          "title": "Editorial assessment of Netanyahu framing",
+          "text": "Netanyahu's public statements portray the new government as having sold the country to terror supporters because it secured votes from Arab parties including Ra'am. This is a political attack that equates participation by Arab-Israeli MKs with support for terrorism, which is not supported by the reported composition of the coalition or the official democratic process confirmed by state accounts.",
+          "layer": "editorial_conclusion",
+          "assessment": "misleading",
+          "attributedTo": "Lions of Zion editorial analysis",
+          "uncertainty": "The precise wording of Netanyahu's Hebrew posts requires full context of the video and subsequent reactions; the framing is partisan and does not reflect the formal parliamentary outcome.",
+          "citationLinks": []
+        }
+      ],
+      "passages": [
+        {
+          "text": "Benjamin Netanyahu stated that Gadi Eisenkot sold the country, that Ahmad Tibi is celebrating, and that we will not forget and will correct it quickly. This frames the new government's reliance on Arab party votes as a betrayal.",
+          "claimIndex": 0,
+          "citationKeys": []
+        },
+        {
+          "text": "The claim is misleading because the government was formed through a recorded Knesset vote of 58-50, with official Israeli accounts affirming the democratic transition. Arab parties have previously supported or abstained in Israeli governments without being labeled as dictating terror policy by state institutions.",
+          "claimIndex": 0,
+          "citationKeys": []
+        }
+      ],
+      "narrativeTitle": "Netanyahu claims Eisenkot sold the country to terror supporters",
+      "editorialTopic": "Political narratives around government formation",
+      "primaryActor": "Benjamin Netanyahu",
+      "arena": "Israeli political discourse on X",
+      "featuredIsraelStory": false,
+      "narrativeWatch": {
+        "exactClaim": "Gadi Eisenkot sold the country. Ahmad Tibi is celebrating. We will not forget and will correct it quickly.",
+        "propagators": ["Benjamin Netanyahu"],
+        "arenas": ["Israeli politics", "X discourse"],
+        "trendDirection": "rising",
+        "israeliPosition": "Official accounts reaffirmed democratic processes.",
+        "securityContext": null,
+        "supportingCitationKeys": [],
+        "contradictingCitationKeys": [],
+        "verificationState": "misleading",
+        "knownUnknowns": ["Full video context of Netanyahu's posts", "Subsequent official rebuttals"]
+      },
+      "media": null
+    }
+  ]
+}

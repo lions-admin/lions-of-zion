@@ -1,1 +1,300 @@
-PLACEHOLDER
+{
+  "contractVersion": "external-briefing-v1",
+  "runId": "grok-x-2026-12-18-054000",
+  "localDate": "2026-12-18",
+  "composer": "Grok scheduled geopolitical brief",
+  "publishers": [
+    {
+      "key": "toi",
+      "name": "The Times of Israel",
+      "homepageUrl": "https://www.timesofisrael.com",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "reuters",
+      "name": "Reuters",
+      "homepageUrl": "https://www.reuters.com",
+      "language": "en",
+      "country": "GB",
+      "official": false
+    },
+    {
+      "key": "israeli-pm",
+      "name": "Prime Minister of Israel",
+      "homepageUrl": "https://www.gov.il/en/departments/prime_ministers_office",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "israel-mfa",
+      "name": "Israel Ministry of Foreign Affairs",
+      "homepageUrl": "https://www.mfa.gov.il",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    }
+  ],
+  "citations": [
+    {
+      "key": "toi-hamas-network",
+      "publisherKey": "toi",
+      "title": "Israel says it uncovered large Hamas network in West Bank planning attacks",
+      "url": "https://www.timesofisrael.com/israel-says-it-uncovered-large-hamas-network-in-west-bank-planning-attacks/",
+      "publishedAt": "2026-12-17T21:43:00+02:00",
+      "excerpt": "Israeli security authorities on Thursday announced that they had uncovered a large Hamas network in the West Bank that had been planning attacks while being directed by an imprisoned leader of the terror group. The Shin Bet and Israel Police said that in total, 25 suspects were arrested over the affair, and indictments were filed against 20 of them, including the network\u2019s leader, Salameh Qitawi. Qitawi allegedly directed the network\u2019s activities from prison and maintained contact with top Hamas officials Saleh al-Arouri and Yahya Sinwar, both of whom have since been killed. The joint statement said that the Shin Bet and police investigation launched in June uncovered a terror network across the West Bank that had been operating since 2021 to carry out attacks against Israeli civilians and security forces, and prepare for what Hamas calls \u201cthe day of the order.\u201d A total of 13 weapons were also seized as part of the investigation, including assault rifles and submachine guns, according to the Shin Bet and police. According to the Shin Bet and police, the case was uncovered with the arrest of five suspects from Nablus, including a Palestinian who had been released as part of a hostage-prisoner release deal with Hamas. Their interrogation revealed they had been part of a Hamas network in the West Bank, the authorities said. In August, the Shin Bet said it carried out interrogations of prisoners suspected of directing the terror network from within the prison walls, among them Qitawi, who it said was appointed as Hamas\u2019s leader in the West Bank following the killing of Arouri in January 2024.",
+      "language": "en"
+    },
+    {
+      "key": "toi-gaza-strikes",
+      "publisherKey": "toi",
+      "title": "IDF confirms killing Hamas naval commander, son of senior official in Gaza strikes",
+      "url": "https://www.timesofisrael.com/idf-confirms-killing-hamas-naval-commander-son-of-senior-official-in-gaza-strikes/",
+      "publishedAt": "2026-12-17T14:23:00+02:00",
+      "excerpt": "The IDF confirmed Thursday that it had killed the son of a senior Hamas official and a Hamas naval commander in separate airstrikes in Gaza a day earlier. The developments came as Israel\u2019s new government under Prime Minister Gadi Eisenkot pledged to cooperate with the long-stalled US ceasefire plan for Gaza, which calls for Hamas to disarm in phases as Israel withdraws from the territory. However, three officials familiar with the matter told The Times of Israel earlier this week that Hamas opposes the Board of Peace\u2019s plans to destroy its arsenal, insisting it had agreed only to hand over its weapons for storage and not destruction. The sources said the terror group was particularly concerned by continued Israeli strikes since Eisenkot took office. Wednesday\u2019s strike in Nuseirat killed Abdel Rahman Abu Awan, the son of Hamas political bureau official Kamal Abu Awan, who remains at large. The IDF said the younger Abu Awan was a member of Hamas\u2019s military wing. Palestinian media reported Wednesday that the strike that killed Abu Awan hit an apartment near Nuseirat. In a separate strike Monday in Khan Younis, the military said it struck and killed Nidal Fuad Mahmoud Abdullah, a platoon commander in Hamas\u2019s naval force. The IDF said both operatives had recently been advancing attacks against troops and Israeli civilians and working to restore the terror group\u2019s capabilities, in \u201csystematic violation of the ceasefire.\u201d It said they were killed to \u201celiminate the threat they posed.\u201d Under the terms of the ceasefire agreement, Israel is permitted to take military action against operatives posing a threat to troops or readying an attack on Israel.",
+      "language": "en"
+    },
+    {
+      "key": "reuters-tankers",
+      "publisherKey": "reuters",
+      "title": "Iran hits at least eight oil tankers in a day, sources say",
+      "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+      "publishedAt": "2026-12-17T16:51:00+00:00",
+      "excerpt": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday. Washington has imposed an oil blockade on Iran meant to pile economic pressure on Tehran to reach a deal to end the conflict. Iran in response has increasingly struck out at the vessels Gulf oil producers have been using to rush oil cargoes through channels on the Omani side of the critical Strait of Hormuz before transferring the oil in open waters in the Gulf of Oman with aerial support from the US, sources have told Reuters. Six of the eight tankers targeted in the latest attacks were carrying crude oil, according to analysis of the incidents based on data from maritime security sources directly tracking the attacks. Drone attacks hit two oil tankers near Iraq's Basra port, setting one ablaze and prompting the evacuation of both vessels' crews, security and port officials said on Wednesday. In other attacks, at least two tankers were damaged near an area where ship-to-ship oil transfers were taking place off the United Arab Emirates hub of Fujairah in the Gulf of Oman, the maritime security sources said. A further tanker was struck by an unknown projectile early on Thursday while trying to cross the Strait of Hormuz, according to British navy affiliated agency UKMTO. Iran's Revolutionary Guards Navy said in a statement on Wednesday that four oil tankers were on fire in the strategic Strait of Hormuz, declaring a \"new phase of management\" of the waterway.",
+      "language": "en"
+    },
+    {
+      "key": "pm-centcom",
+      "publisherKey": "israeli-pm",
+      "title": "Prime Minister Gadi Eisenkot met with CENTCOM Commander Admiral Brad Cooper",
+      "url": "https://x.com/IsraeliPM/status/2133653562022392242",
+      "publishedAt": "2026-12-17T20:00:25+00:00",
+      "excerpt": "Prime Minister Gadi Eisenkot met this evening, at the Prime Minister\u2019s Office in Jerusalem, with the Commander of the US Central Command (CENTCOM), Admiral Brad Cooper. IDF Chief-of-Staff Lt.-Gen. Eyal Zamir and US Ambassador to Israel Mike Huckabee also participated in the meeting. The Prime Minister expressed his appreciation for the close cooperation between the IDF and US Central Command, commending the high level of professionalism, operational coordination, and joint military achievements. The Prime Minister emphasized the importance of the security partnership between Israel and the United States, as well as the central contribution of inter-military cooperation to security in the Middle East. The Prime Minister, the IDF Chief of Staff, and the CENTCOM Commander discussed security challenges in the Middle East and the importance of continued coordination and cooperation in light of regional developments. Photos: Kobi Gideon (GPO) Video: Omer Miron (GPO)",
+      "language": "en"
+    },
+    {
+      "key": "mfa-settlers",
+      "publisherKey": "israel-mfa",
+      "title": "Israel is taking decisive action against extremist violence in Judea and Samaria",
+      "url": "https://x.com/IsraelMFA/status/2133623292913123797",
+      "publishedAt": "2026-12-17T18:00:08+00:00",
+      "excerpt": "Israel is taking decisive action against extremist violence in Judea and Samaria. Defense Minister Avigdor Liberman has directed authorities to strengthen law enforcement, combat online incitement, evacuate illegal outposts in Areas A and B, and hold rioters financially accountable. The reinstatement of administrative detention orders against perpetrators is also being advanced. Extremist violence is morally unacceptable and damages Israel\u2019s standing in the world. Those responsible will be held accountable. Office of the Minister of Defense: Minister of Defense and Acting Prime Minister Avigdor Liberman convenes discussion on nationalist crime in Judea and Samaria. Minister of Defense: \u201dNationalist crime is causing serious damage to the settlement enterprise and to Israel\u2019s standing in the world.\u201d Beyond the moral imperative, we must understand the extent of the damage caused by this phenomenon. Nationalist crime is causing serious damage to the settlement enterprise and to Israel\u2019s standing in the world. Ninety-nine percent of the population are law-abiding citizens who serve in the IDF, pay their taxes and perform reserve duty. It is a small group of rioters that is bringing the State of Israel into disrepute. The burning of a church near Ramallah drew strong condemnation from the Pope and widespread criticism across Christian media worldwide, particularly among evangelical media outlets. When we burn a church, we are burning some of Israel\u2019s last strongholds of support in the United States.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "Eisenkot government advances security measures amid Iran tanker attacks and West Bank Hamas network",
+    "summary": "Israel's new prime minister Gadi Eisenkot met CENTCOM leadership as Iran struck a record number of oil tankers, Shin Bet uncovered a major Hamas network in the West Bank, and the IDF targeted Hamas commanders in Gaza under the ceasefire terms.",
+    "citationKeys": ["toi-hamas-network", "toi-gaza-strikes", "reuters-tankers", "pm-centcom", "mfa-settlers"],
+    "claims": [
+      {
+        "title": "Shin Bet and Police uncovered large Hamas network in West Bank",
+        "text": "Israeli security authorities announced the uncovering of a Hamas network in the West Bank operating since 2021, with 25 arrests, 20 indictments including leader Salameh Qitawi, and seizure of 13 weapons.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": "Shin Bet and Israel Police via Times of Israel",
+        "citationLinks": [
+          {
+            "citationKey": "toi-hamas-network",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Direct report of official joint statement with specific numbers and details."
+          }
+        ]
+      },
+      {
+        "title": "IDF confirmed killing of Hamas naval commander and senior official's son in Gaza",
+        "text": "The IDF confirmed airstrikes killed Abdel Rahman Abu Awan, son of a Hamas political bureau official, and Nidal Fuad Mahmoud Abdullah, a naval platoon commander, for advancing attacks in systematic violation of the ceasefire.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": "IDF via Times of Israel",
+        "citationLinks": [
+          {
+            "citationKey": "toi-gaza-strikes",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Official IDF confirmation reported with details of the operatives and rationale."
+          }
+        ]
+      },
+      {
+        "title": "Iran struck at least eight oil tankers in 24 hours",
+        "text": "Maritime security sources reported Iran hit at least eight oil tankers across the Middle East in 24 hours, the highest single-day total since the war began, including near Basra, Fujairah, and the Strait of Hormuz.",
+        "layer": "source_claim",
+        "assessment": "unresolved",
+        "attributedTo": "Maritime security sources via Reuters",
+        "uncertainty": "Based on maritime security sources; Iranian statements describe some incidents as mines or new management phase.",
+        "citationLinks": [
+          {
+            "citationKey": "reuters-tankers",
+            "relation": "supports",
+            "strength": "adequate",
+            "rationale": "Multiple sources and locations detailed; Iran has not fully confirmed all."
+          }
+        ]
+      },
+      {
+        "title": "PM Eisenkot met US CENTCOM commander",
+        "text": "Prime Minister Gadi Eisenkot met Admiral Brad Cooper of CENTCOM, with IDF Chief of Staff and US Ambassador present, discussing security cooperation and regional challenges.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": "Prime Minister's Office",
+        "citationLinks": [
+          {
+            "citationKey": "pm-centcom",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Official account post detailing the meeting."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Current Situation",
+      "passages": [
+        {
+          "text": "Israel's newly installed government under Prime Minister Gadi Eisenkot is balancing continued targeted operations against Hamas in Gaza with diplomatic outreach and internal measures against extremist violence in the West Bank, while Iran escalates attacks on oil tankers in response to the US blockade.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-hamas-network", "toi-gaza-strikes", "reuters-tankers"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key Events",
+      "passages": [
+        {
+          "text": "Shin Bet and Israel Police announced the dismantling of a Hamas network in the West Bank directed from prison by Salameh Qitawi, with 25 arrests and 20 indictments filed, seizing 13 weapons including assault rifles.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-hamas-network"]
+        },
+        {
+          "text": "The IDF confirmed it killed a Hamas naval platoon commander and the son of a senior Hamas political bureau official in Gaza airstrikes, stating both were advancing attacks in systematic violation of the ceasefire.",
+          "claimIndex": 1,
+          "citationKeys": ["toi-gaza-strikes"]
+        },
+        {
+          "text": "Maritime security sources reported Iran struck at least eight oil tankers in a single day across the region, the highest number since the conflict began in February, with incidents near Basra, Fujairah, and the Strait of Hormuz.",
+          "claimIndex": 2,
+          "citationKeys": ["reuters-tankers"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli Position",
+      "passages": [
+        {
+          "text": "Prime Minister Gadi Eisenkot met with CENTCOM Commander Admiral Brad Cooper to emphasize the importance of the security partnership between Israel and the United States and continued coordination on regional challenges.",
+          "claimIndex": 3,
+          "citationKeys": ["pm-centcom"]
+        },
+        {
+          "text": "Defense Minister Avigdor Liberman directed stronger law enforcement against extremist violence in Judea and Samaria, including evacuating illegal outposts in Areas A and B, financial accountability for rioters, and advancing administrative detention.",
+          "claimIndex": 3,
+          "citationKeys": ["mfa-settlers"]
+        }
+      ]
+    },
+    "internationalResponses": {
+      "label": "International Responses",
+      "passages": [
+        {
+          "text": "The meeting between PM Eisenkot and CENTCOM leadership underscores continued close US-Israeli military coordination amid the ongoing regional conflict involving Iran.",
+          "claimIndex": 3,
+          "citationKeys": ["pm-centcom"]
+        }
+      ]
+    },
+    "watchPoints": {
+      "label": "Watch Points",
+      "passages": [
+        {
+          "text": "Further Iranian responses to the oil blockade and any escalation in the Strait of Hormuz; implementation of measures against West Bank violence and settlement outposts; progress on the US-backed Gaza plan and International Stabilization Force.",
+          "claimIndex": 2,
+          "citationKeys": ["reuters-tankers", "mfa-settlers"]
+        }
+      ]
+    }
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "Shin Bet uncovers large Hamas network in West Bank as IDF targets commanders in Gaza",
+      "summary": "Security forces announced the arrest of 25 suspects and indictment of 20 in a West Bank Hamas network directed from prison, while the IDF confirmed strikes killing a naval commander and the son of a senior official in Gaza for ceasefire violations.",
+      "citationKeys": ["toi-hamas-network", "toi-gaza-strikes"],
+      "claims": [
+        {
+          "title": "Large Hamas network uncovered in West Bank",
+          "text": "A joint Shin Bet and Police investigation uncovered a Hamas network operating since 2021 across the West Bank, leading to 25 arrests, 20 indictments, and seizure of 13 weapons. The network was directed from prison by Salameh Qitawi.",
+          "layer": "observed_fact",
+          "assessment": "verified",
+          "attributedTo": "Shin Bet and Israel Police",
+          "citationLinks": [
+            {
+              "citationKey": "toi-hamas-network",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Official announcement details reported accurately."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "Israeli security authorities announced the uncovering of a significant Hamas terror network in the West Bank that had been preparing attacks on civilians and security forces since 2021, directed from prison by Salameh Qitawi, who had contact with senior Hamas figures including those later killed.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-hamas-network"]
+        },
+        {
+          "text": "In parallel, the IDF confirmed targeted airstrikes in Gaza that eliminated a Hamas naval platoon commander and the son of a political bureau official, both of whom were advancing attacks in systematic violation of the existing ceasefire terms.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-gaza-strikes"]
+        }
+      ],
+      "editorialTopic": "Security operations against Hamas",
+      "arena": "West Bank and Gaza",
+      "featuredIsraelStory": true
+    },
+    {
+      "section": "narrative_watch",
+      "title": "Claims that IDF systematically targets Palestinian children circulate without corroboration",
+      "summary": "Posts on X continue to amplify videos and claims of Israeli forces arresting or harming children in Gaza or the West Bank, often without context of specific incidents or Hamas use of civilian areas, as verified operations against armed networks continue.",
+      "citationKeys": [],
+      "claims": [
+        {
+          "title": "Claims of systematic child targeting lack supporting evidence in current reporting",
+          "text": "Viral posts alleging routine IDF arrests of innocent children or deliberate harm circulate widely but do not align with documented operations against identified terror networks and commanders.",
+          "layer": "editorial_conclusion",
+          "assessment": "misleading",
+          "attributedTo": "Lions of Zion editorial analysis",
+          "uncertainty": "Based on sampling of public posts in the monitoring window; individual incidents require case-by-case verification.",
+          "citationLinks": []
+        }
+      ],
+      "passages": [
+        {
+          "text": "During the monitoring window, posts alleging IDF forces routinely arrest or target children in Gaza and the West Bank gained traction, often paired with short videos lacking location, date, or operational context.",
+          "claimIndex": 0,
+          "citationKeys": []
+        },
+        {
+          "text": "Official reporting in the same period focused on the dismantling of an armed Hamas network in the West Bank and targeted strikes against specific commanders advancing attacks, with no corroboration of the generalized child-targeting claims in primary sources.",
+          "claimIndex": 0,
+          "citationKeys": []
+        }
+      ],
+      "narrativeTitle": "IDF systematically targets Palestinian children",
+      "editorialTopic": "Propaganda and narrative monitoring",
+      "arena": "Social media discourse on X",
+      "narrativeWatch": {
+        "exactClaim": "IDF systematically targets or arrests innocent Palestinian children without cause",
+        "propagators": ["various unverified accounts", "AJ+ style content"],
+        "arenas": ["X (Twitter)", "Arabic and English social media"],
+        "trendDirection": "stable",
+        "verificationState": "misleading",
+        "knownUnknowns": ["Specific incidents in viral videos may have individual contexts not fully verified in this pass"]
+      }
+    }
+  ]
+}

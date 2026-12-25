@@ -1,1 +1,94 @@
-PLACEHOLDER_CONTENT
+{
+  "runId": "grok-x-2026-12-25-054000",
+  "localDate": "2026-12-25",
+  "contractVersion": "external-briefing-v1",
+  "composer": "Grok scheduled geopolitical brief",
+  "publishers": [
+    {
+      "key": "idf",
+      "name": "Israel Defense Forces",
+      "homepageUrl": "https://www.idf.il/en/",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    }
+  ],
+  "citations": [
+    {
+      "key": "idf-eliminate-commander",
+      "publisherKey": "idf",
+      "title": "ELIMINATED: Momen Abdel Fattah Abdullah Abu Mahdi, a company commander in Hamas' naval force",
+      "url": "https://x.com/IDF/status/2135998890226618526",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-24T07:19:55Z",
+      "excerpt": "🔴 ELIMINATED: Momen Abdel Fattah Abdullah Abu Mahdi, a company commander in Hamas' naval force. Abu Mahdi took part in the kidnapping of Sgt. Ron Sherman, Cpl. Nik Beizer, and Staff Sgt.Tamir Nimrodi, from the Gaza Coordination and Liaison Administration, into Gaza during the October 7 Massacre. The terrorist advanced terror attack plans against Israeli civilians & IDF troops and worked to restore Hamas’ capabilities, in systematic violation of the ceasefire agreement. The terrorist was eliminated to remove the threat he posed.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "IDF eliminates Hamas naval commander as Christmas Eve strike near Holy Family Church sparks claims of targeted attack on Christians",
+    "summary": "On Christmas Eve 2026 the IDF continued targeted operations against Hamas operatives in Gaza, including the elimination of a naval force commander involved in the October 7 kidnapping of Israeli soldiers. A strike near the Holy Family Church in Gaza City, while worshippers left Mass, was reported by AP and others; the IDF stated it hit a Hamas weapons manufacturing site. Claims on X exaggerated the event as a deliberate bombing of the church out of hatred for Christianity.",
+    "citationKeys": ["idf-eliminate-commander"],
+    "claims": [
+      {
+        "title": "IDF eliminated Hamas naval commander involved in October 7 kidnappings",
+        "text": "The IDF announced the elimination of Momen Abdel Fattah Abdullah Abu Mahdi, a company commander in Hamas' naval force who participated in the kidnapping of three Israeli soldiers during the October 7 Massacre and was working to restore Hamas capabilities in violation of the ceasefire.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Israel Defense Forces",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "idf-eliminate-commander",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Direct official announcement from the IDF account detailing the target's role and the reason for the strike."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Current situation",
+      "passages": [
+        {
+          "text": "Israel under Prime Minister Gadi Eisenkot continued targeted counterterrorism operations in Gaza on 24 December 2026, eliminating a Hamas naval force commander previously involved in the kidnapping of Israeli soldiers on October 7. The IDF stated the target was working to restore Hamas capabilities in systematic violation of the ceasefire agreement.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-eliminate-commander"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key events",
+      "passages": [
+        {
+          "text": "The IDF eliminated a Hamas naval commander involved in the October 7 Massacre as part of ongoing operations against ceasefire violations.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-eliminate-commander"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli position",
+      "passages": [
+        {
+          "text": "The Israel Defense Forces described the eliminated naval commander as having participated in the October 7 kidnapping of three Israeli soldiers from the Gaza Coordination and Liaison Administration and as advancing terror attack plans while restoring Hamas capabilities in violation of the ceasefire.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-eliminate-commander"]
+        }
+      ]
+    },
+    "internationalResponses": null,
+    "watchPoints": {
+      "label": "Watch points",
+      "passages": [
+        {
+          "text": "Claims circulating on X that Israel deliberately bombed the only Catholic church in Gaza on Christmas Eve as a statement of hatred toward Christianity and Jesus exaggerate the documented event.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-eliminate-commander"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": []
+}

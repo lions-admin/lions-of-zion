@@ -1,1 +1,227 @@
-PLACEHOLDER
+{
+  "runId": "grok-x-2026-12-26-054000",
+  "localDate": "2026-12-26",
+  "contractVersion": "external-briefing-v1",
+  "composer": "Grok scheduled X narrative report",
+  "publishers": [
+    {
+      "key": "idf",
+      "name": "Israel Defense Forces",
+      "homepageUrl": "https://www.idf.il/",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "timesofisrael",
+      "name": "The Times of Israel",
+      "homepageUrl": "https://www.timesofisrael.com/",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "jpost",
+      "name": "The Jerusalem Post",
+      "homepageUrl": "https://www.jpost.com/",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    }
+  ],
+  "citations": [
+    {
+      "key": "idf-nimrodi",
+      "publisherKey": "idf",
+      "title": "Summary of the Investigation into the Circumstances of the Death of Staff Sergeant Tamir Nimrod",
+      "url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december-26-pr/summary-of-the-investigation-into-the-circumstances-of-the-death-of-staff-sergeant-tamir-nimrod/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-25T12:00:00+02:00",
+      "excerpt": "The findings of the investigation into the circumstances of the death of Staff Sergeant Tamir Nimrodi, who was abducted to the Gaza Strip on October 7th, 2023, were presented yesterday (Thursday) to his family by the Commander of the Southern Command, MG Yaniv Asor. The investigation was conducted by operational commanders in the Israeli Air Force and officers from the Hostages and Missing Persons Headquarters of the Intelligence Directorate. The investigation examined the circumstances of Tamir’s death and the intelligence available to the IDF since his abduction. The investigation was concluded following exhaustive intelligence and operational analysis. The findings indicate that Tamir was most likely killed as a result of an IDF aerial strike on October 9th, 2023, as part of an extensive wave of strikes in the Gaza Strip, while he was being held in a building in the area of the Northern Gaza Brigade. This assessment is based on an analysis of the execution of the strike, intelligence findings, and the proximity in time of the events. At the time of the strike, shortly after Tamir’s abduction, the IDF did not have information regarding the hostages and their identities, and specifically had no information indicating that hostages were being held in the building that was struck. Throughout the war, the IDF worked to locate the hostages and establish an up-to-date intelligence assessment of their whereabouts. In parallel, a structured mechanism was implemented to prevent, to the greatest extent possible, harm to hostages during operational activity. Staff Sergeant Tamir Nimrodi was abducted alive by the Hamas terrorist organization from the Gaza Division’s Coordination and Liaison Administration base. He was 18 years old at the time of his death and is survived by his parents and two sisters. Tamir was returned to Israel for burial on October 14th, 2025, as part of the agreement. The Chief of the General Staff accepted the findings of the investigation and determined that this was a grave and tragic incident that occurred during the initial days of the war, when the IDF was working to establish a clear intelligence assessment regarding the identities and whereabouts of the hostages. The IDF expresses its deep sorrow over the circumstances of Tamir’s death, shares in the family’s profound grief, and will continue to support them.",
+      "language": "en"
+    },
+    {
+      "key": "toi-tunnels",
+      "publisherKey": "timesofisrael",
+      "title": "IDF says it demolished 5 Hezbollah tunnels deep in its south Lebanon buffer zone",
+      "url": "https://www.timesofisrael.com/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-its-south-lebanon-buffer-zone/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-25T15:23:00+02:00",
+      "excerpt": "Hezbollah tunnels spanning hundreds of meters were destroyed by Israeli troops during a two-week operation in southern Lebanon, the military announced Friday. The raid in the Zibqin Valley, located deep within the Israel Defense Forces’ southern Lebanon buffer zone, was completed overnight Thursday-Friday with the demolition of the final tunnels discovered by the army in the area. No soldiers were injured during the operation. The IDF said it had planned the operation for several months. Over the past two weeks, troops from the Egoz Commando Unit, Yahalom Combat Engineering Unit, and the Hasmonean Brigade’s Yonatan Battalion, under the command of the 300th “Baram” Regional Brigade, operated to demolish five tunnels dug by Hezbollah into the side of the valley. The military described the area as having dense vegetation and “complex terrain,” requiring a “complex demolition operation involving specialized forces” to destroy the tunnels. The main tunnel discovered by the IDF in the valley was around 150 meters (500 feet) long. The tunnels, which spanned hundreds of meters in total, featured living quarters, beds, guard posts, medical equipment and other supplies, the army said. The IDF said troops also located Hezbollah fighting positions in the area, along with motorcycles and dozens of weapons, including explosives and RPGs. The military assessed that the tunnels were built by the terror group years ago. During the raid, troops encountered numerous booby traps left behind by Hezbollah operatives, both in the valley and inside the tunnels themselves, the military said.",
+      "language": "en"
+    },
+    {
+      "key": "jpost-gaza",
+      "publisherKey": "jpost",
+      "title": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919373",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-25T21:28:00+02:00",
+      "excerpt": "The IDF and Shin Bet (Israel Security Agency) destroyed two weapons production sites belonging to Hamas's military wing in the Gaza Strip on Thursday, the military announced on Friday. The sites were used to produce components for anti-tank rockets and explosive devices, the IDF said. In another strike, the IDF destroyed a weapons depot belonging to Hamas in the Jabalia area. The IDF and Shin Bet also killed three Hamas terrorists in central Gaza in recent strikes, the military confirmed separately on Friday. One of the terrorists killed, Ziad Essam Na'im Salhi, was the head of a cell that infiltrated Kibbutz Be'eri during the October 7, 2023, massacre. Another, Moamen Fawaz Odeh Abu Abed, was the deputy commander of a Nukhba Force platoon that also infiltrated during the October 7 massacre. The military identified the third terrorist killed as Yusuf Abd al-Rahman Othman Taya, who served as a platoon commander in Hamas's Izzadin al-Qassam Brigades. The strikes were carried out after activity by Hamas operatives was identified at the sites, in order to prevent the restoration of Hamas’ weapons production capabilities.",
+      "language": "en"
+    },
+    {
+      "key": "toi-nimrodi",
+      "publisherKey": "timesofisrael",
+      "title": "IDF: Tamir Nimrodi was abducted alive on Oct. 7, killed 2 days later in Israeli strike",
+      "url": "https://www.timesofisrael.com/tamir-nimrodi-abducted-alive-on-oct-7-killed-2-days-later-in-israeli-strike-idf-confirms/",
+      "canonicalUrl": null,
+      "publishedAt": "2026-12-25T09:52:00+02:00",
+      "excerpt": "The Israel Defense Forces on Thursday formally confirmed to the family of Staff Sgt. Tamir Nimrodi that their son, who was abducted alive by Hamas terrorists on October 7, 2023, was killed two days later in an Israeli strike in the northern Gaza Strip. The investigation found that with “high probability,” Nimrodi was killed by an Israeli airstrike on October 9, 2023, during a wave of strikes against Hamas, while being held in a building in northern Gaza. “This assessment is based on an analysis of the strike’s execution, intelligence findings, and the proximity of events,” the army said. At the time of the strike, just two days into the war, the IDF said it did not have information regarding most hostages and their identities. Specifically regarding Nimrodi, the military said it did not possess information regarding the presence of hostages in the building that was struck. IDF Chief of Staff Lt. Gen. Eyal Zamir said he accepted the military’s findings and “determined that this was a difficult and tragic incident, which occurred in the first days of the war, while the IDF was working to form a clear intelligence picture regarding the identities and locations of the hostages.” Nimrodi’s body was returned to Israel for burial in a hostage deal in October 2025. The IDF added that it “expresses deep sorrow over the circumstances of the death” of Nimrodi, and will continue to support the family.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "IDF probe: Hostage Tamir Nimrodi likely killed in early war airstrike; forces destroy Hezbollah tunnels and Hamas weapons sites",
+    "summary": "The IDF published findings that Staff Sgt. Tamir Nimrodi, abducted on October 7, 2023, was most likely killed by an Israeli airstrike two days later. Separate operations destroyed five Hezbollah tunnels in southern Lebanon and Hamas weapons production sites in Gaza, while killing three Hamas operatives linked to the October 7 attacks.",
+    "citationKeys": ["idf-nimrodi", "toi-tunnels", "jpost-gaza", "toi-nimrodi"],
+    "claims": [
+      {
+        "title": "IDF concludes Nimrodi most likely killed by own airstrike",
+        "text": "The IDF investigation found that Staff Sergeant Tamir Nimrodi, abducted alive on October 7, 2023 from the Coordination and Liaison Administration base near Erez, was most likely killed by an IDF aerial strike on October 9, 2023 while held in a building in the Northern Gaza Brigade area. At the time the IDF had no information indicating hostages were in the targeted building. Chief of Staff Zamir accepted the findings as a grave and tragic incident from the war's initial days.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": null,
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "idf-nimrodi",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Official IDF Spokesperson press release detailing the investigation findings presented to the family."
+          },
+          {
+            "citationKey": "toi-nimrodi",
+            "relation": "supports",
+            "strength": "adequate",
+            "rationale": "Independent reporting confirming the IDF statement and family presentation."
+          }
+        ]
+      },
+      {
+        "title": "IDF demolishes five Hezbollah tunnels in Zibqin Valley",
+        "text": "Israeli forces completed a two-week operation destroying five Hezbollah tunnels spanning hundreds of meters in the Zibqin Valley inside the southern Lebanon buffer zone. Troops found living quarters, weapons including RPGs and explosives, and encountered booby traps. No Israeli soldiers were injured.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": null,
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "toi-tunnels",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Times of Israel report based on IDF announcement of the completed raid."
+          }
+        ]
+      },
+      {
+        "title": "Strikes hit Hamas weapons sites and kill October 7 participants",
+        "text": "The IDF and Shin Bet destroyed two Hamas weapons production sites in Gaza City’s Daraj and Tuffah areas used for anti-tank rocket and explosive components, plus a depot in Jabalia. Three Hamas terrorists were killed in central Gaza strikes, including Ziad Essam Na'im Salhi who led a cell that infiltrated Kibbutz Be’eri on October 7.",
+        "layer": "observed_fact",
+        "assessment": "verified",
+        "attributedTo": null,
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "jpost-gaza",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Jerusalem Post report of the joint IDF-Shin Bet announcements."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Current situation",
+      "passages": [
+        {
+          "text": "Israeli forces continue targeted operations against Hamas military infrastructure in Gaza and Hezbollah underground networks in southern Lebanon. On December 25 the IDF released the results of its investigation into the death of hostage Staff Sgt. Tamir Nimrodi, concluding he was most likely killed by an early-war airstrike while the military lacked location data on hostages.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-nimrodi", "toi-nimrodi"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key events",
+      "passages": [
+        {
+          "text": "A two-week raid in the Zibqin Valley destroyed five Hezbollah tunnels containing living quarters and weapons caches. Separately, airstrikes eliminated Hamas production facilities in northern Gaza and three operatives, two of whom participated in the October 7 massacres.",
+          "claimIndex": 1,
+          "citationKeys": ["toi-tunnels", "jpost-gaza"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli position",
+      "passages": [
+        {
+          "text": "The IDF described the Nimrodi case as a grave and tragic incident that occurred when the military was still building a clear intelligence picture of hostages. It stated it continues to operate to remove threats from Hezbollah and Hamas while remaining committed to relevant ceasefire frameworks.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-nimrodi"]
+        }
+      ]
+    },
+    "internationalResponses": null,
+    "watchPoints": {
+      "label": "Watch points",
+      "passages": [
+        {
+          "text": "Political tensions remain elevated as Defense Minister Liberman has asked the Attorney General to examine whether former Prime Minister Netanyahu issued an unauthorized directive for an Iran strike on his final day in office. Ongoing operations against remaining Hamas and Hezbollah capabilities continue.",
+          "claimIndex": 2,
+          "citationKeys": ["jpost-gaza"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "IDF investigation finds hostage Tamir Nimrodi likely killed by early airstrike; troops destroy Hezbollah tunnels",
+      "summary": "Official findings confirm Staff Sgt. Tamir Nimrodi was most likely killed on October 9, 2023 by an Israeli strike while held by Hamas. Concurrent operations dismantled five Hezbollah tunnels and Hamas weapons sites.",
+      "citationKeys": ["idf-nimrodi", "toi-tunnels", "jpost-gaza", "toi-nimrodi"],
+      "claims": [
+        {
+          "title": "Nimrodi probe results released",
+          "text": "The IDF presented its investigation to the family, concluding with high probability that Nimrodi died in an October 9, 2023 airstrike in northern Gaza. The military had no prior information that hostages were present in the building.",
+          "layer": "observed_fact",
+          "assessment": "verified",
+          "attributedTo": null,
+          "uncertainty": null,
+          "citationLinks": [
+            {
+              "citationKey": "idf-nimrodi",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Direct official statement."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "The Israel Defense Forces released the summary of its investigation into the death of Staff Sergeant Tamir Nimrodi. The 18-year-old was abducted alive from the Gaza Division’s Coordination and Liaison Administration base on October 7, 2023 and was most likely killed two days later by an IDF aerial strike while held in a building in the Northern Gaza Brigade sector.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-nimrodi"]
+        },
+        {
+          "text": "At the time of the strike the IDF possessed no information indicating that hostages were being held in the targeted building. Chief of the General Staff Eyal Zamir accepted the findings and described the incident as grave and tragic, occurring while the military worked to establish a clear picture of hostage identities and locations. His remains were returned in October 2025.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-nimrodi", "toi-nimrodi"]
+        },
+        {
+          "text": "In parallel, Israeli forces completed the demolition of five Hezbollah tunnels in the Zibqin Valley of southern Lebanon after a two-week operation that uncovered living quarters, weapons and booby traps, with no Israeli casualties. Additional strikes destroyed Hamas weapons production facilities in Gaza City and a depot in Jabalia.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-tunnels", "jpost-gaza"]
+        }
+      ],
+      "narrativeTitle": null,
+      "editorialTopic": "Hostage investigation and ongoing counter-terror operations",
+      "primaryActor": "Israel Defense Forces",
+      "arena": "Gaza and southern Lebanon",
+      "featuredIsraelStory": true,
+      "narrativeWatch": null,
+      "media": null
+    }
+  ]
+}

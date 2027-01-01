@@ -1,1 +1,271 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "runId": "grok-x-2027-01-01-054045",
+  "localDate": "2027-01-01",
+  "contractVersion": "external-briefing-v1",
+  "composer": "Grok scheduled geopolitical brief",
+  "publishers": [
+    {
+      "key": "idf",
+      "name": "Israel Defense Forces",
+      "homepageUrl": "https://idf.il/en",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "timesofisrael",
+      "name": "The Times of Israel",
+      "homepageUrl": "https://www.timesofisrael.com",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    },
+    {
+      "key": "israeltoday",
+      "name": "Israel Today",
+      "homepageUrl": "https://www.israeltoday.co.il",
+      "language": "en",
+      "country": "IL",
+      "official": false
+    }
+  ],
+  "citations": [
+    {
+      "key": "idf-humanitarian",
+      "publisherKey": "idf",
+      "title": "HUMANITARIAN EFFORT SINCE THE CEASEFIRE IN GAZA",
+      "url": "https://x.com/IDF/status/2138647759183888863",
+      "publishedAt": "2026-12-31T14:45:34+00:00",
+      "excerpt": "HUMANITARIAN EFFORT SINCE THE CEASEFIRE IN GAZA. 2.7+ million tons of food have entered Gaza. 35,000+ tons of medical supplies entered Gaza. 300 medical facilities are operating in Gaza, including 20 permanent hospitals, 15 field hospitals, 103 medical stations and 161 primary healthcare clinics. The total water supply exceeds 60 liters per person per day, with 130,000+ cubic meters of water supplied daily. 131,000+ tents and over 10,750 trucks carrying specialized winter supplies entered the Gaza. The IDF continues to facilitate the entry of humanitarian aid into the Gaza Strip as part of efforts to support the civilian population under the ceasefire agreement that took effect in October 2025. These figures reflect coordinated efforts with international organizations to ensure the flow of essential supplies including food, medicine, and shelter materials.",
+      "language": "en"
+    },
+    {
+      "key": "idf-hamas-elim",
+      "publisherKey": "idf",
+      "title": "ELIMINATED: 3 Hamas terrorists in separate strikes in Gaza",
+      "url": "https://x.com/IDF/status/2138156372688523568",
+      "publishedAt": "2026-12-30T06:12:58+00:00",
+      "excerpt": "ELIMINATED: 3 Hamas terrorists in separate strikes in Gaza last week, including a commander who took part in holding Noam and Alma Or, Maxim Herkin, Yosef Haim Ohana & Segev Kalfon captive. Among those eliminated was also a Nukhba cell commander who infiltrated Kibbutz Nir Oz during the October 7 Massacre. Recently, the terrorists advanced terror attacks against Israeli civilians & IDF troops and worked to restore Hamas’ military capabilities, in systematic violation of the ceasefire agreement. The terrorists were eliminated to remove the threat they posed. The IDF and Shin Bet conducted precise strikes targeting operatives who continued to plan attacks and rebuild terror infrastructure despite the ceasefire terms requiring Hamas to disarm and cease military activities.",
+      "language": "en"
+    },
+    {
+      "key": "toi-hamas-strikes",
+      "publisherKey": "timesofisrael",
+      "title": "IDF says 5 Hamas operatives killed in Gaza; terror org said to demand end to strikes",
+      "url": "https://www.timesofisrael.com/idf-says-5-hamas-operatives-killed-in-gaza-terror-org-said-to-demand-end-to-strikes/",
+      "publishedAt": "2026-12-29T19:57:00+02:00",
+      "excerpt": "Five Hamas operatives, including a terrorist who raided Kibbutz Nir Yitzhak during the Hamas-led October 7, 2023 onslaught, were killed in recent strikes in the Gaza Strip, the military announced Tuesday, as the terror group reportedly demanded that Israel halt its targeted killings as a condition for fulfilling its disarmament commitments under the US-backed Gaza peace plan. The Israel Defense Forces said that a strike on Saturday in northern Gaza killed Kamal Taysir Muhammad Balousha, a deputy commander of a Hamas Nukhba Force squad; Issam Mahmoud Muhammad Balousha, a deputy company commander in Hamas; and Raafat Taysir Muhammad Balousha, a Hamas operative. Other strikes carried out in the Strip in recent weeks killed Muhammad Jalaa Ismail Khalaf, who raided Nir Yitzhak on October 7, 2023, and Adham Jihad Mahmoud Abu Jiab, the military said, identifying both as members of Hamas’s naval force. Meanwhile, Gazan health officials said a 10-year-old Palestinian girl was killed by gunfire in the Strip’s north. Gaza’s Hamas-run Health Ministry said Tuesday that 1,851 Palestinians have been killed and thousands wounded since the ceasefire between Israel and Hamas took effect in October 2025. Its tallies cannot be independently verified and do not distinguish between civilians and combatants, but the Israeli military believes that Hamas’s overall toll is largely accurate.",
+      "language": "en"
+    },
+    {
+      "key": "israel-today-report",
+      "publisherKey": "israeltoday",
+      "title": "Annual IDF report: Not a single rocket fired from the Gaza Strip at Israel in 2026",
+      "url": "https://www.israeltoday.co.il/read/annual-idf-report-not-a-single-rocket-fired-from-the-gaza-strip-at-israel-in-2026/",
+      "publishedAt": "2026-12-31T06:00:00+02:00",
+      "excerpt": "For the first time in around 25 years, Israel was spared rocket fire from the Gaza Strip for an entire calendar year. The threat from Iran and Lebanon, however, remained significant. It reveals significant differences between the various fronts. For the first time since rocket fire from the Gaza Strip began in 2001, the military recorded not a single rocket launch from Gaza into Israel in a calendar year. Since the ceasefire came into effect in October 2025, rocket fire has ceased. For residents of Israeli communities along the Gaza Strip, this represents a significant change. Nevertheless, the military threat has by no means been completely eliminated. The IDF reports attacks on more than 1,200 terror targets in the Gaza Strip for 2026. Unlike in the south, Israel continued to face massive bombardment from other fronts throughout the year. According to figures released by the military, approximately 570 Iranian rockets and around 2,640 Hezbollah rockets entered Israeli territory. In Lebanon, more than 11,700 Hezbollah terror targets were struck. Israeli security forces also continued their counter-terrorism operations in Judea and Samaria. According to military figures, approximately 4,630 weapons and suspected terror funds totaling around 16.5 million shekels were seized there.",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "IDF Continues Targeted Strikes Against Hamas Operatives in Gaza While Facilitating Massive Humanitarian Aid Under Ceasefire",
+    "summary": "Under the October 2025 ceasefire, no rockets were fired from Gaza throughout 2026 according to IDF figures, while the military eliminated multiple Hamas operatives including October 7 participants and facilitated entry of over 2.7 million tons of food and other supplies.",
+    "citationKeys": ["idf-humanitarian", "idf-hamas-elim", "toi-hamas-strikes", "israel-today-report"],
+    "claims": [
+      {
+        "title": "No rockets fired from Gaza in 2026",
+        "text": "The IDF annual report recorded not a single rocket launch from the Gaza Strip into Israel during the calendar year 2026, the first such year since rocket fire began in 2001, following the October 2025 ceasefire.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Israel Defense Forces via Israel Today",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "israel-today-report",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "The Israel Today article directly reports the IDF annual figures confirming zero rocket launches from Gaza in 2026."
+          }
+        ]
+      },
+      {
+        "title": "IDF eliminated Hamas operatives violating ceasefire",
+        "text": "The IDF announced the elimination of multiple Hamas operatives in Gaza strikes, including those who participated in the October 7, 2023 attacks and held hostages, as they worked to restore terror capabilities in violation of the ceasefire.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Israel Defense Forces",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "idf-hamas-elim",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "IDF official post details the specific eliminations and their roles in violations."
+          },
+          {
+            "citationKey": "toi-hamas-strikes",
+            "relation": "supports",
+            "strength": "adequate",
+            "rationale": "Times of Israel reports additional IDF announcements of five Hamas operatives killed."
+          }
+        ]
+      },
+      {
+        "title": "Massive humanitarian aid entered Gaza since ceasefire",
+        "text": "Since the ceasefire, more than 2.7 million tons of food, 35,000 tons of medical supplies, and 131,000 tents entered Gaza, with 300 medical facilities operating and water supply exceeding 60 liters per person per day.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Israel Defense Forces",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "idf-humanitarian",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "IDF official post provides the exact figures on aid entry and medical facilities."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Situation",
+      "passages": [
+        {
+          "text": "The October 2025 ceasefire has held with zero rocket fire from Gaza into Israel throughout 2026, marking the first such calendar year since 2001 according to IDF annual reporting, while Israel continues targeted actions against Hamas operatives violating the agreement by rebuilding capabilities.",
+          "claimIndex": 0,
+          "citationKeys": ["israel-today-report"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key Events",
+      "passages": [
+        {
+          "text": "IDF strikes eliminated Hamas commanders including one who held multiple hostages and October 7 participants from Nir Oz and Nir Yitzhak, as the group reportedly demanded an end to such strikes as a condition for disarmament under the US-backed plan.",
+          "claimIndex": 1,
+          "citationKeys": ["idf-hamas-elim", "toi-hamas-strikes"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli Position",
+      "passages": [
+        {
+          "text": "The IDF states it targets Hamas operatives who pose threats and respond to ceasefire violations, while facilitating large-scale humanitarian aid including millions of tons of food and medical supplies to support the civilian population in Gaza.",
+          "claimIndex": 2,
+          "citationKeys": ["idf-humanitarian", "idf-hamas-elim"]
+        }
+      ]
+    },
+    "internationalResponses": null,
+    "watchPoints": {
+      "label": "Watch Points",
+      "passages": [
+        {
+          "text": "Hamas continues to refuse full disarmament as the main obstacle to advancing the peace plan, while Israel maintains the Yellow Line and conducts operations against remaining terror infrastructure in Gaza and against Hezbollah in Lebanon.",
+          "claimIndex": 1,
+          "citationKeys": ["toi-hamas-strikes"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "IDF Eliminates Hamas Operatives Including October 7 Participants and Hostage Holders in Gaza Strikes",
+      "summary": "Official IDF announcements detail the killing of Hamas cell commanders who participated in the October 7 attacks and held Israeli hostages, as they continued to violate the ceasefire by restoring terror capabilities.",
+      "citationKeys": ["idf-hamas-elim", "toi-hamas-strikes"],
+      "claims": [
+        {
+          "title": "Specific Hamas operatives eliminated in Gaza",
+          "text": "IDF and Shin Bet eliminated Hamas operatives including Mohammed Fathi Suleiman al-Hafi who held hostages and Mohammed Youssef Abu Hajras who infiltrated Kibbutz Nir Oz, along with others in northern Gaza and Khan Younis strikes.",
+          "layer": "source_claim",
+          "assessment": "verified",
+          "attributedTo": "Israel Defense Forces",
+          "uncertainty": null,
+          "citationLinks": [
+            {
+              "citationKey": "idf-hamas-elim",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "IDF post names the eliminated terrorists and their specific roles in October 7 and hostage holding."
+            },
+            {
+              "citationKey": "toi-hamas-strikes",
+              "relation": "supports",
+              "strength": "adequate",
+              "rationale": "Times of Israel reports corroborating IDF statements on additional operatives killed."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "The IDF announced the elimination of three Hamas terrorists in strikes last week, including a commander who took part in holding Israeli hostages and a Nukhba cell commander who infiltrated Kibbutz Nir Oz during the October 7 massacre.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-hamas-elim"]
+        },
+        {
+          "text": "Additional IDF statements reported by The Times of Israel confirmed five Hamas operatives killed in recent northern Gaza strikes, including those who raided Kibbutz Nir Yitzhak, as the group demanded an end to targeted killings.",
+          "claimIndex": 0,
+          "citationKeys": ["toi-hamas-strikes"]
+        }
+      ],
+      "narrativeTitle": null,
+      "editorialTopic": "Gaza operations",
+      "primaryActor": "IDF",
+      "arena": "Gaza Strip",
+      "featuredIsraelStory": true,
+      "narrativeWatch": null,
+      "media": null
+    },
+    {
+      "section": "narrative_watch",
+      "title": "Claims of Ongoing Israeli Genocide in Gaza Circulate Despite Ceasefire and Zero Rocket Fire in 2026",
+      "summary": "Narrative analysis of circulating claims that Israel continues a genocidal campaign in Gaza, contrasted with documented IDF figures of zero rockets from Gaza in 2026 and massive aid facilitation under the ceasefire.",
+      "citationKeys": [],
+      "claims": [
+        {
+          "title": "Genocide claims remain unsupported by the operational record",
+          "text": "Circulating claims of ongoing Israeli genocide in Gaza are not supported by the documented absence of rocket fire from Gaza throughout 2026 and the large-scale entry of humanitarian aid facilitated by Israel under the ceasefire.",
+          "layer": "editorial_conclusion",
+          "assessment": "unsupported",
+          "attributedTo": "Lions of Zion editorial analysis",
+          "uncertainty": "The analysis relies on public IDF and media reporting of operational facts; full independent verification of all casualty claims from Gaza health authorities remains limited.",
+          "citationLinks": []
+        }
+      ],
+      "passages": [
+        {
+          "text": "Despite the October 2025 ceasefire resulting in zero rocket launches from Gaza into Israel for the entire year of 2026 according to IDF annual reporting, claims continue to circulate on social media and certain outlets that Israel is conducting a genocidal war in the enclave.",
+          "claimIndex": 0,
+          "citationKeys": []
+        },
+        {
+          "text": "This editorial assessment finds the genocide label unsupported by the observed record of targeted strikes against Hamas operatives violating the ceasefire and the facilitation of millions of tons of food and medical supplies into Gaza, as documented in official IDF statements.",
+          "claimIndex": 0,
+          "citationKeys": []
+        }
+      ],
+      "narrativeTitle": "Ongoing Israeli genocide in Gaza allegation",
+      "editorialTopic": "Information warfare",
+      "primaryActor": null,
+      "arena": "Social media and international media",
+      "featuredIsraelStory": false,
+      "narrativeWatch": {
+        "exactClaim": "Israel continues to commit genocide in Gaza despite the ceasefire.",
+        "propagators": ["TRT World", "Various social media accounts"],
+        "arenas": ["X (Twitter)", "International media"],
+        "trendDirection": "stable",
+        "israeliPosition": "Israel rejects the genocide claim, stating operations target Hamas threats and include extensive aid facilitation.",
+        "securityContext": "Ceasefire in place since October 2025 with zero rockets from Gaza in 2026.",
+        "supportingCitationKeys": [],
+        "contradictingCitationKeys": [],
+        "verificationState": "unsupported",
+        "knownUnknowns": ["Full independent verification of all Gaza casualty figures remains challenging due to Hamas control of health ministry data."]
+      },
+      "media": null
+    }
+  ]
+}

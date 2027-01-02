@@ -1,1 +1,273 @@
-PLACEHOLDER
+{
+  "runId": "grok-x-2027-01-02-054012",
+  "localDate": "2027-01-02",
+  "contractVersion": "external-briefing-v1",
+  "composer": "Grok scheduled geopolitical brief",
+  "publishers": [
+    {
+      "key": "idf",
+      "name": "Israel Defense Forces",
+      "homepageUrl": "https://idf.il/en",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "israelpm",
+      "name": "Prime Minister of Israel",
+      "homepageUrl": "https://www.gov.il/en/departments/prime_ministers_office",
+      "language": "en",
+      "country": "IL",
+      "official": true
+    },
+    {
+      "key": "ap",
+      "name": "Associated Press",
+      "homepageUrl": "https://apnews.com",
+      "language": "en",
+      "country": "US",
+      "official": false
+    },
+    {
+      "key": "aj",
+      "name": "Al Jazeera English",
+      "homepageUrl": "https://www.aljazeera.com",
+      "language": "en",
+      "country": "QA",
+      "official": false
+    }
+  ],
+  "citations": [
+    {
+      "key": "eisenkot-speech",
+      "publisherKey": "israelpm",
+      "title": "Prime Minister Gadi Eisenkot statement on joint operation against Iran",
+      "url": "https://x.com/IsraeliPM/status/2139172455247753502",
+      "publishedAt": "2027-01-02T01:30:31+00:00",
+      "excerpt": "Prime Minister Gadi Eisenkot: Citizens of Israel, A short while ago, the State of Israel, together with the United States, launched a joint, intense, and targeted operation aimed at inflicting significant, long-term damage on the nuclear and military capabilities of the Iranian regime – efforts that the Iranian regime has accelerated anew in recent months. In recent weeks, I have spoken several times with the President of the United States and Israel's greatest friend, President Trump. Following months of negotiations, our American partners reached the understanding that the diplomatic track with the Iranian regime has, at this stage, been exhausted. At the same time, the regime accelerated its efforts to arm itself with nuclear and mass destruction capabilities that would pose a threat to Israel, the United States, and the free world. This is a state of affairs we must not accept. The time has come. Our partners and we have decided to act to achieve this shared goal. The Israel Defense Forces and the United States military will once again fight together, shoulder to shoulder, in defense and offense.",
+      "language": "en"
+    },
+    {
+      "key": "idf-true-alliance",
+      "publisherKey": "idf",
+      "title": "OPERATION TRUE ALLIANCE: JOINT ISRAELI AND U.S. MILITARY OPERATION AGAINST THE IRANIAN TERROR REGIME",
+      "url": "https://x.com/IDF/status/2139141125348700508",
+      "publishedAt": "2027-01-01T23:26:02+00:00",
+      "excerpt": "OPERATION TRUE ALLIANCE: JOINT ISRAELI AND U.S. MILITARY OPERATION AGAINST THE IRANIAN TERROR REGIME. The opening strikes targeted military assets across Iran, including military commanders, missile launch sites & aerial defense systems in central and western Iran. The operation aims to degrade Iran’s nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.",
+      "language": "en"
+    },
+    {
+      "key": "idf-zamir",
+      "publisherKey": "idf",
+      "title": "IDF Chief of Staff on joint campaign in Iran",
+      "url": "https://x.com/IDF/status/2139189939455635694",
+      "publishedAt": "2027-01-02T02:40:00+00:00",
+      "excerpt": "In the past few hours, the IDF, together with the U.S. military, joined together in a campaign in Iran. We launched this operation to further diminish grave, existential threats posed to the State of Israel. This includes further degrading Iran’s nuclear program and military capabilities and disrupting its efforts to develop weapons of mass destruction. — IDF Chief of the General Staff, LTG Eyal Zamir.",
+      "language": "en"
+    },
+    {
+      "key": "ap-strikes",
+      "publisherKey": "ap",
+      "title": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles",
+      "url": "https://apnews.com/article/mideast-gaza-january-1-2027-3f0e95770678ea3bff06f2b4313c986d",
+      "publishedAt": "2027-01-02T01:56:00+00:00",
+      "excerpt": "The U.S. president said the new strikes on Iran were a joint campaign with Israel, marking a return to major operations after a months-long lull in the 10-month-old conflict. This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era, Trump said in a social media posting. Iranian state media reported explosions across the nation, including in the capital, Tehran, early Saturday. The Israeli military said the new strikes have targeted military commanders, missile launch sites and air defense systems in central and western Iran, and that the Israeli air force is continuing to strike military targets across Iran. Iran’s state-run broadcaster said Iran has fired the first wave of missiles toward Israel, and air raid sirens rang out in Israel.",
+      "language": "en"
+    },
+    {
+      "key": "aj-fordow",
+      "publisherKey": "aj",
+      "title": "BREAKING: Iran’s Atomic Energy Organisation has said the US and Israel have attacked the Fordow nuclear facility",
+      "url": "https://x.com/AJEnglish/status/2139202522459857294",
+      "publishedAt": "2027-01-02T03:30:00+00:00",
+      "excerpt": "BREAKING: Iran’s Atomic Energy Organisation has said the US and Israel have attacked the Fordow nuclear facility, according to Iranian state media. LIVE updates: https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+      "language": "en"
+    }
+  ],
+  "dailyBrief": {
+    "title": "Israel and US launch Operation True Alliance against Iranian nuclear and military capabilities",
+    "summary": "Prime Minister Gadi Eisenkot announced a joint US-Israeli operation named True Alliance to inflict long-term damage on Iran's nuclear and military programs after diplomacy was exhausted. The IDF confirmed strikes on commanders, missile sites and air defenses in central and western Iran.",
+    "citationKeys": ["eisenkot-speech", "idf-true-alliance", "idf-zamir", "ap-strikes"],
+    "claims": [
+      {
+        "title": "Joint Operation True Alliance launched",
+        "text": "The State of Israel together with the United States launched a joint intense and targeted operation aimed at inflicting significant long-term damage on the nuclear and military capabilities of the Iranian regime.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Prime Minister Gadi Eisenkot",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "eisenkot-speech",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Direct statement by the Prime Minister announcing the operation and its aims."
+          }
+        ]
+      },
+      {
+        "title": "IDF confirms opening strikes on military targets",
+        "text": "The opening strikes targeted military assets across Iran including military commanders missile launch sites and aerial defense systems in central and western Iran.",
+        "layer": "source_claim",
+        "assessment": "verified",
+        "attributedTo": "Israel Defense Forces",
+        "uncertainty": null,
+        "citationLinks": [
+          {
+            "citationKey": "idf-true-alliance",
+            "relation": "supports",
+            "strength": "strong",
+            "rationale": "Official IDF announcement of Operation True Alliance and initial targets."
+          }
+        ]
+      }
+    ],
+    "situation": {
+      "label": "Current situation",
+      "passages": [
+        {
+          "text": "In the early hours of 2 January 2027 Israel and the United States launched a joint military operation named True Alliance against Iranian nuclear and military capabilities. Prime Minister Eisenkot stated that diplomacy had been exhausted and the regime had accelerated efforts to arm itself with nuclear and mass destruction capabilities.",
+          "claimIndex": 0,
+          "citationKeys": ["eisenkot-speech"]
+        }
+      ]
+    },
+    "keyEvents": {
+      "label": "Key events",
+      "passages": [
+        {
+          "text": "The IDF reported that the opening strikes targeted military commanders missile launch sites and air defense systems in central and western Iran. Chief of Staff Zamir said the campaign aims to further degrade Iran's nuclear program and disrupt weapons of mass destruction efforts.",
+          "claimIndex": 1,
+          "citationKeys": ["idf-true-alliance", "idf-zamir"]
+        }
+      ]
+    },
+    "israeliPosition": {
+      "label": "Israeli position",
+      "passages": [
+        {
+          "text": "Eisenkot emphasized that the operation may be prolonged but Israel is determined to remove the grave threat and open the door to positive strategic change. He called on the public to follow Home Front Command guidelines.",
+          "claimIndex": 0,
+          "citationKeys": ["eisenkot-speech"]
+        }
+      ]
+    },
+    "internationalResponses": null,
+    "watchPoints": {
+      "label": "Watch points",
+      "passages": [
+        {
+          "text": "Iran has fired missiles toward Israel according to state media and air raid sirens sounded. Further waves of strikes are expected as the operation continues.",
+          "claimIndex": 1,
+          "citationKeys": ["ap-strikes"]
+        }
+      ]
+    },
+    "media": null
+  },
+  "articles": [
+    {
+      "section": "israel_update",
+      "title": "Eisenkot announces Operation True Alliance: joint US-Israel strikes on Iranian nuclear and military targets",
+      "summary": "Prime Minister Gadi Eisenkot confirmed the launch of a joint operation with the United States to inflict long-term damage on Iran's nuclear and military capabilities after months of diplomacy failed.",
+      "citationKeys": ["eisenkot-speech", "idf-true-alliance"],
+      "claims": [
+        {
+          "title": "Operation aims at long-term damage to Iranian capabilities",
+          "text": "The joint operation is aimed at inflicting significant long-term damage on the nuclear and military capabilities of the Iranian regime which has accelerated efforts anew in recent months.",
+          "layer": "source_claim",
+          "assessment": "verified",
+          "attributedTo": "Prime Minister Gadi Eisenkot",
+          "uncertainty": null,
+          "citationLinks": [
+            {
+              "citationKey": "eisenkot-speech",
+              "relation": "supports",
+              "strength": "strong",
+              "rationale": "Eisenkot's public address details the aims and the exhaustion of diplomacy."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "Prime Minister Gadi Eisenkot addressed the nation stating that Israel and the United States launched a joint intense and targeted operation to inflict significant long-term damage on Iran's nuclear and military capabilities.",
+          "claimIndex": 0,
+          "citationKeys": ["eisenkot-speech"]
+        },
+        {
+          "text": "The IDF named the campaign Operation True Alliance and reported that opening strikes hit military commanders missile launch sites and aerial defense systems in central and western Iran.",
+          "claimIndex": 0,
+          "citationKeys": ["idf-true-alliance"]
+        }
+      ],
+      "narrativeTitle": null,
+      "editorialTopic": "Operation True Alliance against Iran",
+      "primaryActor": "Prime Minister Gadi Eisenkot",
+      "arena": "Iran",
+      "featuredIsraelStory": true,
+      "narrativeWatch": null,
+      "media": null
+    },
+    {
+      "section": "narrative_watch",
+      "title": "Iranian state media claims US and Israel attacked Fordow nuclear facility",
+      "summary": "Al Jazeera reported that Iran's Atomic Energy Organisation said the US and Israel attacked the Fordow facility according to state media amid the ongoing joint strikes.",
+      "citationKeys": ["aj-fordow", "ap-strikes"],
+      "claims": [
+        {
+          "title": "Claim of attack on Fordow",
+          "text": "Iran’s Atomic Energy Organisation has said the US and Israel have attacked the Fordow nuclear facility according to Iranian state media.",
+          "layer": "source_claim",
+          "assessment": "disputed",
+          "attributedTo": "Iranian state media via Al Jazeera",
+          "uncertainty": "No independent confirmation of specific targeting of Fordow; IDF described strikes on military targets including air defenses and launch sites.",
+          "citationLinks": [
+            {
+              "citationKey": "aj-fordow",
+              "relation": "supports",
+              "strength": "adequate",
+              "rationale": "Al Jazeera reported the claim from Iranian state media."
+            },
+            {
+              "citationKey": "ap-strikes",
+              "relation": "contextualizes",
+              "strength": "adequate",
+              "rationale": "AP reported general strikes and Iranian response without confirming Fordow."
+            }
+          ]
+        }
+      ],
+      "passages": [
+        {
+          "text": "Al Jazeera English reported that Iran’s Atomic Energy Organisation said the US and Israel have attacked the Fordow nuclear facility according to Iranian state media as joint strikes continued.",
+          "claimIndex": 0,
+          "citationKeys": ["aj-fordow"]
+        },
+        {
+          "text": "Associated Press noted explosions across Iran including Tehran and that Iranian state media said missiles were fired toward Israel while air raid sirens sounded in Israel. Israeli military statements focused on military targets in central and western Iran.",
+          "claimIndex": 0,
+          "citationKeys": ["ap-strikes"]
+        }
+      ],
+      "narrativeTitle": "Iran claims Fordow nuclear site struck in joint operation",
+      "editorialTopic": "Iranian claims on Fordow",
+      "primaryActor": "Iranian Atomic Energy Organisation",
+      "arena": "Iran nuclear program",
+      "featuredIsraelStory": false,
+      "narrativeWatch": {
+        "exactClaim": "The US and Israel have attacked the Fordow nuclear facility.",
+        "propagators": ["Iranian state media", "Al Jazeera English"],
+        "arenas": ["Iran nuclear program", "US-Israel strikes"],
+        "trendDirection": "new",
+        "israeliPosition": "IDF statements describe strikes on military commanders, missile launch sites and air defense systems without specifying Fordow.",
+        "securityContext": "Ongoing joint military operation against Iranian nuclear and military capabilities.",
+        "supportingCitationKeys": ["aj-fordow"],
+        "contradictingCitationKeys": [],
+        "verificationState": "disputed",
+        "knownUnknowns": ["Independent confirmation of specific Fordow targeting", "Extent of damage if any"]
+      },
+      "media": null
+    }
+  ]
+}
